@@ -1,0 +1,21 @@
+#colorBox {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #000;
+    margin-top: 10px;
+}
+
+#colorDisplay {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+#red::-webkit-slider-runnable-track {
+    background-color: red;
+}
+  #green::-webkit-slider-runnable-track {
+      background-color: green;
+  }
+  #blue::-webkit-slider-runnable-track {
+      background-color: blue;
+  }
